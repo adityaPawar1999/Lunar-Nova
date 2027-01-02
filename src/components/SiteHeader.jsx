@@ -6,6 +6,7 @@ import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const currentPath = window.location.pathname;
   const links = [['Home', '/#home'], ['Videos', '/videos'], ['Games', '/games'], ['About', '/about'], ['Contact', '/contact']];
 
   return (
@@ -15,7 +16,14 @@ export default function SiteHeader() {
         <span>LUNAR <b>NOVA</b><i>Â®</i></span>
       </a>
       <nav className={open ? 'nav-links nav-open' : 'nav-links'} aria-label="Main navigation">
-        {links.map(([name, href]) => <a key={name} href={href} onClick={() => setOpen(false)}>{name}</a>)}
+        {links.map(([name, href]) => {
+          const active = href === '/#home'
+            ? currentPath === '/'
+            : href === '/games'
+              ? currentPath === '/games' || currentPath.startsWith('/games/')
+              : currentPath === href;
+          return <a key={name} href={href} className={active ? 'active' : undefined} aria-current={active ? 'page' : undefined} onClick={() => setOpen(false)}>{name}</a>;
+        })}
         <a className="nav-yt" href="https://www.youtube.com/@lunarnova_io" target="_blank" rel="noreferrer">
           Subscribe <ArrowOutwardRoundedIcon fontSize="small" />
         </a>

@@ -1,5 +1,6 @@
 ﻿import React from 'react';
 import ArrowOutwardRoundedIcon from '@mui/icons-material/ArrowOutwardRounded';
+import StarRoundedIcon from '@mui/icons-material/StarRounded';
 
 export default function AboutPage() {
   return (
@@ -16,7 +17,7 @@ export default function AboutPage() {
         <p>From quiet backroads to beautifully weird indie worlds, this channel follows the fun wherever it leads. No tier lists. No genre loyalty. Just good games, curious detours, and the occasional spectacular crash.</p>
         <a className="text-link" href="https://www.youtube.com/@lunarnova_io" target="_blank" rel="noreferrer">COME ALONG FOR THE RIDE <ArrowOutwardRoundedIcon /></a>
       </div>
-      <div className="about-stamp">NO MAP<br />REQUIRED <span>âœ³</span></div>
+      <div className="about-stamp">NO MAP<br />REQUIRED <StarRoundedIcon className="about-stamp-star" /></div>
     </section>
   );
 }

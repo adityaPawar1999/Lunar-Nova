@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import NorthEastRoundedIcon from '@mui/icons-material/NorthEastRounded';
 import SendRoundedIcon from '@mui/icons-material/SendRounded';
+import StarRoundedIcon from '@mui/icons-material/StarRounded';
 
 const emptyForm = { name: '', game: '', message: '' };
 
@@ -17,13 +18,13 @@ export default function ContactPage() {
         <div className="section-kicker"><span /> YOUR TURN TO PICK</div>
         <h2>Know a game<br />we should <span className="gradient-text">get lost in?</span></h2>
         <p>Send a little signal from your corner of the universe. Indie gems and oddball adventures especially welcome.</p>
-        <div className="contact-orbit" aria-hidden="true">âœ³</div>
+        <div className="contact-orbit" aria-hidden="true"><StarRoundedIcon /></div>
       </div>
       <form className="suggest-form" onSubmit={submit}>
         <div className="form-top"><span>INCOMING TRANSMISSION</span><span>âŒ &nbsp; OPEN CHANNEL</span></div>
         {submitted ? (
           <div className="success-message">
-            <span>âœ³</span><h3>Signal received.</h3><p>Thanks, {form.name}. Weâ€™ll add {form.game} to the radar.</p>
+            <StarRoundedIcon className="success-star" /><h3>Signal received.</h3><p>Thanks, {form.name}. Weâ€™ll add {form.game} to the radar.</p>
             <button type="button" className="text-link" onClick={() => { setSubmitted(false); setForm(emptyForm); }}>SEND ANOTHER SIGNAL â†—</button>
           </div>
         ) : (

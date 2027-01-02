@@ -1,4 +1,5 @@
 ﻿import React from 'react';
+import ArrowBackRoundedIcon from '@mui/icons-material/ArrowBackRounded';
 import ArrowRightAltRoundedIcon from '@mui/icons-material/ArrowRightAltRounded';
 import { games } from '../games/games';
 
@@ -11,7 +12,7 @@ export default function GameDetailPage({ slug }) {
         <div className="game-not-found">
           <div className="section-kicker"><span /> UNKNOWN SECTOR</div>
           <h1>That world isnâ€™t on the map.</h1>
-          <a className="text-link" href="/games">â† BACK TO ALL GAMES</a>
+          <a className="text-link" href="/games"><ArrowBackRoundedIcon /> BACK TO ALL GAMES</a>
         </div>
       </main>
     );
@@ -19,7 +20,7 @@ export default function GameDetailPage({ slug }) {
 
   return (
     <main className="game-detail-page">
-      <div className="game-detail-top"><a className="text-link" href="/games">â† BACK TO ALL GAMES</a><span className="game-detail-coordinate">LUNAR NOVA / GAME FILE</span></div>
+      <div className="game-detail-top"><a className="text-link" href="/games"><ArrowBackRoundedIcon /> BACK TO ALL GAMES</a><span className="game-detail-coordinate">LUNAR NOVA / GAME FILE</span></div>
       <section className="game-detail-intro">
         <div className="section-kicker"><span /> {game.genre.toUpperCase()} / FIELD NOTE</div>
         <h1>{game.title}</h1><p>{game.description}</p>

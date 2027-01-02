@@ -1,7 +1,7 @@
 ﻿import React from 'react';
 import { useEffect, useState } from 'react';
-import ArrowOutwardRoundedIcon from '@mui/icons-material/ArrowOutwardRounded';
 import PlayArrowRoundedIcon from '@mui/icons-material/PlayArrowRounded';
+import StarRoundedIcon from '@mui/icons-material/StarRounded';
 import { games } from '../games/games';
 import { socials } from '../data/socials';
 
@@ -29,13 +29,13 @@ export default function Hero() {
           <div>
             <p className="hero-tagline">No single genre.<br /><em>No limits.</em></p>
             <a className="button button-lilac" href="https://www.youtube.com/@lunarnova_io" target="_blank" rel="noreferrer">
-              <PlayArrowRoundedIcon /> Watch on YouTube <ArrowOutwardRoundedIcon className="button-arrow" />
+              <PlayArrowRoundedIcon /> Watch on YouTube
             </a>
           </div>
-          <div className="hero-aside"><span className="aside-spark">âœ³</span><span>PRESS START<br />TO GET LOST</span><span className="aside-coords">19Â° 43' 12.0" N<br />OFF THE MAP</span></div>
+          <div className="hero-aside"><StarRoundedIcon className="aside-spark" /><span>PRESS START<br />TO GET LOST</span><span className="aside-coords">19Â° 43' 12.0" N<br />OFF THE MAP</span></div>
         </div>
       </div>
-      <div className="hero-socials"><span>FIND US OUT THERE</span><div>{socials.map(({ name, href, Icon }) => <a key={name} href={href} target="_blank" rel="noreferrer" aria-label={`${name} (opens in a new tab)`}><Icon /></a>)}</div></div>
+      <div className="hero-socials"><span>FIND US OUT THERE</span><div>{socials.map(({ name, href, Icon }) => <a className={`social-${name.toLowerCase()}`} key={name} href={href} target="_blank" rel="noreferrer" aria-label={`${name} (opens in a new tab)`}><Icon /></a>)}</div></div>
       <a className="scroll-cue" href="#videos"><span>SCROLL TO EXPLORE</span><span className="scroll-line" /></a>
       <div className="hero-counter">{String(heroSlide + 1).padStart(2, '0')} <span>/</span> {String(heroImages.length).padStart(2, '0')}</div>
     </section>
