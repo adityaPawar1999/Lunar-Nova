@@ -1,6 +1,17 @@
-// Add one object per video. Replace the thumbnail and paste its YouTube URL.
+// Set homepage to 1 to show a video in Latest Transmissions; use 0 to keep it in the archive only.
+// Add one object per video with its category and game so the library page can group it.
 export const videos = [
-  { image: '/videos/images/IMHG9d_Obg1JQ.png', youtubeUrl: 'https://www.youtube.com/@lunarnova_io', title: 'A tiny delivery van. A very big problem.' },
-  { image: '/videos/images/IMVOgzjiMT15Y.png', youtubeUrl: 'https://www.youtube.com/@lunarnova_io', title: 'Taking the scenic route (and getting lost)' },
-  { image: '/videos/images/IMEZG7f_BN7m0.png', youtubeUrl: 'https://www.youtube.com/@lunarnova_io', title: 'One last package before sunset' }
+  { homepage : 1, 
+    image: 'https://img.youtube.com/vi/0EEZxkbcmbE/hqdefault.jpg', youtubeUrl: 'https://youtu.be/0EEZxkbcmbE?si=x2PeKCzx5jLHtFjw', title: 'American Truck Simulator Gameplay', category: 'Simulation', game: 'American Truck Simulator' },
+  { homepage : 0, image: 'https://img.youtube.com/vi/W0LXYFLNPcM/hqdefault.jpg', youtubeUrl: 'https://youtu.be/W0LXYFLNPcM?si=EbtlreuP1dGTlnjb', title: 'War Thunder 1080p 60FPS: The Ultimate WWII Tank Showdown | Epic Battles | RTX ON | Ultra Graphics', category: 'Action', game: 'War Thunder' },
+  { homepage : 1, image: 'https://img.youtube.com/vi/loNdLs1pvK0/hqdefault.jpg', youtubeUrl: 'https://youtu.be/loNdLs1pvK0?si=iXRMTL5iqOeQE5oA', title: 'New YouTube Video', category: 'Parcel Delivery', game: 'Deadline Delivery' },
+  { homepage : 1, image: 'https://img.youtube.com/vi/1LsvbiASJrY/hqdefault.jpg', youtubeUrl: 'https://youtu.be/1LsvbiASJrY?si=XOjRw1Bo0wUohszE', title: 'Lake View Cabin to Serr Lodge 🚙🏔️ | Over the Hill', category: 'Off-road', game: 'Over the Hill' },
+  { homepage : 1, image: 'https://img.youtube.com/vi/_XqdF4_JOXE/hqdefault.jpg', youtubeUrl: 'https://www.youtube.com/live/_XqdF4_JOXE?si=gutESU1M8B0h0jnd', title: 'Chill gaming, off-road adventures & camping vibes. Join the journey', category: 'Off-road', game: 'Over the Hill' },
+  { homepage : 1, image: 'https://img.youtube.com/vi/4Z47aUUDs5g/hqdefault.jpg', youtubeUrl: 'https://www.youtube.com/live/4Z47aUUDs5g?si=OCFtpKjKIdQv-scn', title: 'Over the Hill 🌅 | Relaxing Gameplay LIVE | Cozy Off-Road Adventure', category: 'Off-road', game: 'Over the Hill' },
+  { homepage : 0, image: 'https://img.youtube.com/vi/-UmkQlbvUYM/hqdefault.jpg', youtubeUrl: 'https://youtu.be/-UmkQlbvUYM?si=N0nkK-r3xMiKOpz_', title: "I Drove Over the Hill to Camp... and Couldn't Turn Back | Camping Never Gets Old | Over the hill", category: 'Off-road', game: 'Over the Hill' },
+  { homepage : 1, image: 'https://img.youtube.com/vi/n4POZpnrL_E/hqdefault.jpg', youtubeUrl: 'https://youtu.be/n4POZpnrL_E?si=pdPR1bhXJsHIxM4j', title: 'Call of Duty WWII Full Campaign Walkthrough | 4K RTX ON | Epic War Story', category: 'Action', game: 'Call of Duty: WWII' },
+  { homepage : 0, image: 'https://img.youtube.com/vi/FcAYHoHwckY/hqdefault.jpg', youtubeUrl: 'https://youtu.be/FcAYHoHwckY?si=F5-HN3zK2h7P9bSw', title: 'Call of Duty WWII Full Campaign Walkthrough | 4K RTX ON | Epic War Story', category: 'Action', game: 'Call of Duty: WWII' },
+  { homepage : 0, image: 'https://img.youtube.com/vi/EmOcoZM3SfU/hqdefault.jpg', youtubeUrl: 'https://youtu.be/EmOcoZM3SfU?si=1RkvHq96Z2LVVve0', title: 'Delivering a Giant Thrashing Marlin in Deliver At All Costs! (Fishing for Love)', category: 'Action', game: 'Deliver At All Costs' },
+  { homepage : 0, image: 'https://img.youtube.com/vi/X8bNoFD38dU/hqdefault.jpg', youtubeUrl: 'https://youtu.be/X8bNoFD38dU?si=adAAsXx9n1RM5MbC', title: 'Messing with the Police in GTA 5: Hilarious Moments! | GTA5 | RTX ON | Ultra Graphics', category: 'Action', game: 'Grand Theft Auto V' },
+  { homepage : 0, image: 'https://img.youtube.com/vi/Vv8Ssp_DWA0/hqdefault.jpg', youtubeUrl: 'https://youtu.be/Vv8Ssp_DWA0?si=TAgJmncdPQoMWgRA', title: 'Echoes of the Nether: The Fiery Pursuit | Minecraft | RTX ON | Ultra High Graphics', category: 'Sandbox', game: 'Minecraft' }
 ];
